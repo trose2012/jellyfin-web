@@ -46,7 +46,9 @@
     }
   ],
   "menuLinks": [],
-  "servers": [],
+  "servers": [
+    "https://medianetworks.top"
+  ],
   "plugins": [
     "playAccessValidation/plugin",
     "experimentalWarnings/plugin",
